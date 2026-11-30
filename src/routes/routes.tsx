@@ -7,6 +7,7 @@ import { VerifyPage } from "@/pages/auth/VerifyPage";
 import { AppHeader } from "@/components/layout/AppHeader";
 import { createBrowserRouter } from "react-router-dom";
 import { ProtectedRoute } from "@/pages/auth/ProtectedRoute";
+import { Register } from "@/pages/register/Register";
 
 export const router = createBrowserRouter([
 
@@ -16,6 +17,7 @@ export const router = createBrowserRouter([
         children: [
             { path: "/", element: <LoginPage /> },
             { path: "/sign-up", element: <SignUpPage /> },
+            
             { path: "/verify", element: <VerifyPage /> },
         ]
     },
@@ -27,6 +29,8 @@ export const router = createBrowserRouter([
             path: "/",
             element: <AppHeader />,
             children: [
+                {path: "/register", element: <Register/>},
+                
                 { path: "/dashboard", element: <DashboardPage /> },
             ] 
         }]

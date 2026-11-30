@@ -16,67 +16,67 @@ export function DecorativeLoginCard() {
         "
         >
             <div className="flex w-full flex-col gap-4">
-            <div className="w-full h-8 flex flex-col items-center justify-center gap-3 bg-aged-mustard border-t-0 px-5">
-                <Separator className="opacity-20" />
-                <Separator className="opacity-20" />
-            </div>
-            <div className=" w-full h-8 flex flex-col items-center justify-center gap-3 bg-secondary px-5">
-                <Separator className="opacity-20" />
-                <Separator className="opacity-20" />
-            </div>
-            <div className=" w-full h-8 flex flex-col items-center justify-center gap-3 bg-background px-5">
-                <Separator className="opacity-20" />
-                <Separator className="opacity-20" />
-            </div>
-            <div className="w-full h-8 flex flex-col items-center justify-center gap-3 bg-accent px-5">
-                <Separator className="opacity-20" />
-                <Separator className="opacity-20" />
-            </div>
-            <div className="w-full h-8 flex flex-col items-center justify-center gap-3 bg-aged-mustard px-5">
-                <Separator className="opacity-20" />
-                <Separator className="opacity-20" />
-            </div>
-            <div className="w-full h-8 flex flex-col items-center justify-center gap-3 bg-secondary px-5">
-                <Separator className="opacity-20" />
-                <Separator className="opacity-20" />
-            </div>
-            <div className=" w-full h-8 flex flex-col items-center justify-center gap-3 bg-background px-5">
-                <Separator className="opacity-20" />
-                <Separator className="opacity-20" />
-            </div>
-            <div className=" w-full h-8 flex flex-col items-center justify-center gap-3 bg-accent px-5">
-                <Separator className="opacity-20" />
-                <Separator className="opacity-20" />
-            </div>
+                <div className="w-full h-8 flex flex-col items-center justify-center gap-3 bg-aged-mustard border-t-0 px-5">
+                    <Separator className="opacity-20" />
+                    <Separator className="opacity-20" />
+                </div>
+                <div className=" w-full h-8 flex flex-col items-center justify-center gap-3 bg-secondary px-5">
+                    <Separator className="opacity-20" />
+                    <Separator className="opacity-20" />
+                </div>
+                <div className=" w-full h-8 flex flex-col items-center justify-center gap-3 bg-background px-5">
+                    <Separator className="opacity-20" />
+                    <Separator className="opacity-20" />
+                </div>
+                <div className="w-full h-8 flex flex-col items-center justify-center gap-3 bg-accent px-5">
+                    <Separator className="opacity-20" />
+                    <Separator className="opacity-20" />
+                </div>
+                <div className="w-full h-8 flex flex-col items-center justify-center gap-3 bg-aged-mustard px-5">
+                    <Separator className="opacity-20" />
+                    <Separator className="opacity-20" />
+                </div>
+                <div className="w-full h-8 flex flex-col items-center justify-center gap-3 bg-secondary px-5">
+                    <Separator className="opacity-20" />
+                    <Separator className="opacity-20" />
+                </div>
+                <div className=" w-full h-8 flex flex-col items-center justify-center gap-3 bg-background px-5">
+                    <Separator className="opacity-20" />
+                    <Separator className="opacity-20" />
+                </div>
+                <div className=" w-full h-8 flex flex-col items-center justify-center gap-3 bg-accent px-5">
+                    <Separator className="opacity-20" />
+                    <Separator className="opacity-20" />
+                </div>
 
-            {/* Creating more line on large screens */}
-            <div className="w-full h-8 hidden  flex-col items-center justify-center gap-3 bg-aged-mustard px-5 lg:flex">
-                <Separator className="opacity-20" />
-                <Separator className="opacity-20" />
-            </div>
+                {/* Creating more line on large screens */}
+                <div className="w-full h-8 hidden  flex-col items-center justify-center gap-3 bg-aged-mustard px-5 lg:flex">
+                    <Separator className="opacity-20" />
+                    <Separator className="opacity-20" />
+                </div>
 
-            <div className="w-full h-8 hidden flex-col items-center justify-center gap-3 bg-secondary border-t-0 px-5 lg:flex">
-                <Separator className="opacity-20" />
-                <Separator className="opacity-20" />
-            </div>
-            <div className=" w-full h-8 hidden flex-col items-center justify-center gap-3 bg-background px-5 lg:flex">
-                <Separator className="opacity-20" />
-                <Separator className="opacity-20" />
-            </div>
-            <div className=" w-full h-8 hidden flex-col items-center justify-center gap-3 bg-accent px-5 lg:flex">
-                <Separator className="opacity-20" />
-                <Separator className="opacity-20" />
-            </div>
-            <div className="w-full h-8 hidden  flex-col items-center justify-center gap-3 bg-aged-mustard px-5 lg:flex">
-                <Separator className="opacity-20" />
-                <Separator className="opacity-20" />
-            </div>
+                <div className="w-full h-8 hidden flex-col items-center justify-center gap-3 bg-secondary border-t-0 px-5 lg:flex">
+                    <Separator className="opacity-20" />
+                    <Separator className="opacity-20" />
+                </div>
+                <div className=" w-full h-8 hidden flex-col items-center justify-center gap-3 bg-background px-5 lg:flex">
+                    <Separator className="opacity-20" />
+                    <Separator className="opacity-20" />
+                </div>
+                <div className=" w-full h-8 hidden flex-col items-center justify-center gap-3 bg-accent px-5 lg:flex">
+                    <Separator className="opacity-20" />
+                    <Separator className="opacity-20" />
+                </div>
+                <div className="w-full h-8 hidden  flex-col items-center justify-center gap-3 bg-aged-mustard px-5 lg:flex">
+                    <Separator className="opacity-20" />
+                    <Separator className="opacity-20" />
+                </div>
 
-            <div className="w-full h-8 hidden flex-col items-center justify-center gap-3 bg-secondary border-t-0 px-5 lg:flex">
-                <Separator className="opacity-20" />
-                <Separator className="opacity-20" />
-            </div>
-            
+                <div className="w-full h-8 hidden flex-col items-center justify-center gap-3 bg-secondary border-t-0 px-5 lg:flex">
+                    <Separator className="opacity-20" />
+                    <Separator className="opacity-20" />
+                </div>
+
             </div>
 
 

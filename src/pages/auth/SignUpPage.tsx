@@ -127,7 +127,7 @@ export function SignUpPage() {
 
             <div className="flex flex-col gap-1 ">
             <Label htmlFor="firstName" className="text-xxs font-bold text-white uppercase tracking-wider ">First Name</Label>
-            <Input {...register("firstName")} id="firstName" type="text" autoComplete="firstName" placeholder="John" className="w-full p-6 bg-background rounded-none" />
+            <Input {...register("firstName")} id="firstName" type="text" autoComplete="given-name" placeholder="John" className="w-full p-6 bg-background rounded-none" />
             {
               errors.firstName && <p id="firstName-error" role="alert"> {errors.firstName.message}</p>
             }
@@ -135,7 +135,7 @@ export function SignUpPage() {
 
             <div className="flex flex-col gap-1 ">
             <Label htmlFor="lastName" className="text-xxs font-bold text-white uppercase tracking-wider ">Last Name</Label>
-            <Input {...register("lastName")} id="lastName" type="text" autoComplete="lastName" placeholder="Doe" className="w-full p-6 bg-background rounded-none" />
+            <Input {...register("lastName")} id="lastName" type="text" autoComplete="family-name" placeholder="Doe" className="w-full p-6 bg-background rounded-none" />
             {
               errors.lastName && <p id="lastName-error" role="alert"> {errors.lastName.message}</p>
             }

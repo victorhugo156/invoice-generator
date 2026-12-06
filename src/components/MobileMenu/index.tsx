@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import gsap from 'gsap'
 import { useGSAP } from '@gsap/react'
 import { Separator } from "@/components/ui/separator"
-import { SignOutIcon } from"@phosphor-icons/react"
+import { SignOutIcon, UserIcon } from"@phosphor-icons/react"
 
 gsap.registerPlugin(useGSAP)
 
@@ -114,13 +114,17 @@ export function MobileMenu() {
               </Link>
             </li>
           ))}
-          <li className='my-10'>
+          <li className=''>
             <div className='flex flex-col gap-3'>
-              <Separator/>
+              <Separator className='mt-10 opacity-10'/>
+              <div className='flex items-center gap-0.5'>
+                <UserIcon size={12}/>
+                Profile
+              </div>
+              <Separator className='mt-10 opacity-10'/>
               <div className='flex items-center gap-0.5'>
                 <SignOutIcon size={12}/>
               <Link to="/">Logout</Link>
-
               </div>
               
             </div>

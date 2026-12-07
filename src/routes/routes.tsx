@@ -30,7 +30,6 @@ export const router = createBrowserRouter([
             element: <AppHeader />,
             children: [
                 {path: "/register", element: <Register/>},
-                
                 { path: "/dashboard", element: <DashboardPage /> },
             ] 
         }]
